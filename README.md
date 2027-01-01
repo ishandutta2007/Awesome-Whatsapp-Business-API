@@ -1,6 +1,16 @@
-# Awesome-Whatsapp-Business-API
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome WhatsApp Business API — Curated SaaS BSPs, Cloud API SDKs & Open-Source Gateways" width="100%"/>
+</p>
 
-## Top WhatsApp Business API Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 💬 Awesome WhatsApp Business API
+
+## 🚀 Top WhatsApp Business API Ecosystem
 
 
 
@@ -28,7 +38,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 
@@ -40,89 +50,51 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global Communications Platform as a Service (CPaaS) and conversational messaging market is valued at **$18.5B–$34B** (2025–2026), with WhatsApp Business API driving a major share of enterprise OTT messaging and conversational commerce growth. The sector is **moderately fragmented**: global CPaaS incumbents (Twilio, Sinch, Infobip, Vonage) hold significant enterprise share, while a vibrant tier of specialized BSPs and SMB-focused platforms (Gupshup, Respond.io, Wati, Interakt, Zoko) compete on no-code automation, regional pricing, and e-commerce integrations.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Twilio WhatsApp Business API](https://www.twilio.com/en-us/whatsapp)** | Official Cloud API access with Twilio's Programmable Messaging API, supporting `whatsapp:<E.164>` addressing, webhooks, and templates. | `$0/mo` base + `$0.005/msg` + Meta fees | 30-day free trial, 100 free WhatsApp messages, no CC required | ~$5.8B annual revenue |
+| **[Sinch](https://www.sinch.com/)** | Global BSP with rich interactive messaging (cards, quick replies, list pickers) and chatbot automation. | `$0.005/msg` est. entry / custom + Meta fees | Free developer trial account with test credits & sandbox | ~$2.6B annual revenue |
+| **[Infobip](https://www.infobip.com/)** | Enterprise BSP with step-by-step embedded signup, traffic-light quality monitoring, and multi-channel routing. | `$49/mo` est. entry / custom volume + Meta fees | Free developer trial account with test credits & sandbox | ~$2.3B annual revenue |
+| **[Vonage](https://www.vonage.com/)** | BSP with V4 Embedded Sign-Up flow, isolated Messaging Accounts (PMA), and multi-channel CPaaS APIs. | `$0.005/msg` pay-as-you-go + Meta fees | Free trial with initial promotional credit & WhatsApp sandbox | ~$1.3B annual revenue ($6.2B acq.) |
+| **[Gupshup](https://www.gupshup.io/)** | Managed BSP with Console Self-Serve and Enterprise accounts, AI chatbot tooling, localization, and flat-rate messaging. | `$0/mo` self-serve wallet + Meta fees | Free developer sandbox for API & template testing | ~$350M est. rev ($1.4B valuation) |
+| **[Respond.io](https://respond.io/)** | Meta Premier Partner and BSP with zero message markups, AI Agents, WhatsApp Business Calling API, and CRM integrations. | `$79/mo` (Starter, billed annually) + Meta fees | 7-day free trial with Growth-level features | $35M ARR (~$250M valuation) |
+| **[Wati](https://www.wati.io/)** | WhatsApp developer API and shared team inbox with no-code flows, broadcasts, and CRM connectors. | `$59/mo` (Growth, 3 seats) + Meta fees | 7-day free trial, no CC required | ~$17.5M est. rev ($92M valuation) |
+| **[Interakt](https://www.interakt.shop/)** | Official WhatsApp Business API for SMBs with shared WhatsApp/Instagram inbox, no-code chatbots, and ROI tracking. | `~$12/mo` (`₹999/mo` Starter) + Meta fees | 14-day free trial, no CC required | ~$4.5M ARR est. rev |
+| **[Zoko](https://www.zoko.io/)** | E-commerce-focused WhatsApp Business API with REST endpoints, Shopify integration, and multi-agent inbox. | `$49.99/mo` (Starter, unlimited agents) + Meta fees | 7-day free trial | ~$3M ARR est. rev |
 
 
 
-- **[Twilio WhatsApp Business API](https://www.twilio.com/en-us/whatsapp)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **Official Cloud API access with Twilio's Programmable Messaging API**—send notifications, two-way conversations, and chatbots using the `whatsapp:<E.164>` address format . **One WABA per Twilio Account**; webhook configuration per sender; template messages required for business-initiated notifications except replies to user-initiated messages . **Cost**: Twilio adds **$0.005/msg** on top of Meta's per-conversation fees—at 1M marketing messages/month in the US, that is **~$30k** vs. **~$25k** for Meta direct . **Best for**: existing Twilio users wanting WhatsApp integrated with SMS and other Twilio products—accepting the per-message markup.
+- **[whatsapp-web.js](https://github.com/pedroslopez/whatsapp-web.js)** [![GitHub stars](https://img.shields.io/github/stars/pedroslopez/whatsapp-web.js?style=social&color=white)](https://github.com/pedroslopez/whatsapp-web.js/stargazers)  
+  **The most popular Node.js client library for WhatsApp Web**—Apache-2.0, Puppeteer-based. Supports sending/receiving media, group management, reactions, and stickers via an event-driven JavaScript API. **Critical caveat**: uses unofficial WhatsApp Web automation—subject to ban risk for unsolicited bulk messaging.
 
+- **[Baileys](https://github.com/WhiskeySockets/Baileys)** [![GitHub stars](https://img.shields.io/github/stars/WhiskeySockets/Baileys?style=social&color=white)](https://github.com/WhiskeySockets/Baileys/stargazers)  
+  **Lightweight WebSocket-based TypeScript/JavaScript WhatsApp Web API**—no browser/Puppeteer overhead. Powers many self-hosted gateways (including Evolution API and WA Gateway) with multi-device support, low memory footprint, and full message/media handling. **Critical caveat**: unofficial protocol—use dedicated numbers and avoid spam.
 
+- **[Evolution API](https://github.com/EvolutionAPI/evolution-api)** [![GitHub stars](https://img.shields.io/github/stars/EvolutionAPI/evolution-api?style=social&color=white)](https://github.com/EvolutionAPI/evolution-api/stargazers)  
+  **The most complete open-source WhatsApp integration layer**—**Apache-2.0 based license**, Node.js/TypeScript. **Backends**: **Baileys** (free, unofficial WhatsApp Web protocol) or **official WhatsApp Business Cloud API**. **Deployment**: Railway template with Postgres and Redis; multi-instance management; web manager at `/manager`. **Cost**: **no license fee or per-message charge**—you pay only for infrastructure (~**$5–15/month** on Railway). **Capabilities**: multi-tenant SaaS with isolated WhatsApp instances per client; webhooks, WebSocket, RabbitMQ, and SQS events.
 
-- **[Gupshup](https://www.gupshup.io/)**  
+- **[WAHA (WhatsApp HTTP API)](https://github.com/devlikeapro/waha)** [![GitHub stars](https://img.shields.io/github/stars/devlikeapro/waha?style=social&color=white)](https://github.com/devlikeapro/waha/stargazers)  
+  **Self-hosted WhatsApp HTTP API in Docker**—run a REST API and webhooks for WhatsApp in minutes with multiple engine backends (WEBJS, NOWEB, GOWS). Ideal for language-agnostic integrations (Python, Go, PHP, n8n) with Swagger/OpenAPI docs out of the box.
 
-  **BSP with three account types**—Console Self-Serve, Self-Serve, and Enterprise/Console Enterprise . **Configuration**: Enterprise accounts use HSM Account ID/password; Self-Serve accounts use App ID (WABA ID) and API Key . **Strengths**: AI chatbot, localization, and high-volume rates—for India/SEA, Gupshup's flat rates typically beat percentage markups . **Best for**: SMBs and teams needing a managed BSP with chatbot tooling—accepting markup on messages plus tooling fees .
+- **[wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)** [![GitHub stars](https://img.shields.io/github/stars/open-wa/wa-automate-nodejs?style=social&color=white)](https://github.com/open-wa/wa-automate-nodejs/stargazers)  
+  **Production-oriented Node.js WhatsApp automation library**—supports multi-device, Docker deployment, Easy API REST server, and rich media/sticker/group tooling.
 
+- **[WA Gateway (mimamch)](https://github.com/mimamch/wa-gateway)** [![GitHub stars](https://img.shields.io/github/stars/mimamch/wa-gateway?style=social&color=white)](https://github.com/mimamch/wa-gateway/stargazers)  
+  **Self-hosted, multi-session WhatsApp gateway with web dashboard**—TypeScript. **Features**: multi-device/multi-session (many phone numbers on one server); web dashboard for QR/pairing code linking; shared inbox with real-time chat; team roles (owner/admin/member); SQLite or Postgres; webhooks and audit log. **Critical caveat**: **uses unofficial WhatsApp Web protocol (Baileys)**—bulk or unsolicited messages can get your number banned.
 
-
-- **[Infobip](https://www.infobip.com/)**  
-
-  **BSP with step-by-step embedded signup**—connects Facebook Business Manager, creates/selects WABA, registers phone number, sets display name, and waits for verification . **Traffic light system** for phone number quality (Green/Yellow/Red); display name must match website branding exactly . **Best for**: enterprises wanting a managed BSP with guided onboarding—accepting conversation-based Meta pricing plus Infobip platform fees .
-
-
-
-- **[Sinch](https://www.sinch.com/)**  
-
-  **BSP with WhatsApp Business API**—**98% average open rate** for business messages; rich interactions (text, image, video, audio, emoji, location, URLs, cards, quick replies, list pickers); chatbot automation for FAQs, after-hours enquiries, follow-ups, and promotional campaigns . **Critical requirement**: opt-ins required before starting template conversations; **BSP required** for API access . **Best for**: businesses wanting measurable growth with managed WhatsApp automation—accepting BSP markup and opt-in compliance .
-
-
-
-- **[Vonage](https://www.vonage.com/)**  
-
-  **BSP with V4 Embedded Sign-Up flow**—self-service onboarding for existing or new WhatsApp business accounts . **New account model**: **WhatsApp Account (WAAC)** holds phone numbers, usernames, profiles, catalogs; **Messaging Account (PMA)** holds templates and billing—each BSP integration gets its own isolated PMA . **Phone number limits**: new Business Portfolios capped at **2 registered business numbers**; increases to **20** if verified or at 2,000 messaging tier . **Best for**: direct customers wanting self-service onboarding with isolated billing and templates—accepting that partners/tech providers must follow a different enrollment path .
-
-
-
-- **[Wati](https://www.wati.io/)**  
-
-  **WhatsApp developer API with one base URL and bearer token**—send templates, reply in chat, receive webhooks, and hand off to team inbox . **Capabilities**: templates (start conversations, scheduled sends), broadcasts (with cost estimation), messaging (text, media, buttons inside 24-hour window), webhooks (up to **144 retries every 10 minutes**; rate limits return 429 with `Retry-After`), scoped API tokens (v3) . **Rate limits**: `/sendTemplateMessage` — Growth **30/10s**, Pro **60/10s**, Business **100/10s** . **Best for**: SMBs and no-code teams wanting a shared inbox with flows and CRM connectors—accepting **~20% markup plus $49–299/mo** tooling fees .
-
-
-
-- **[Respond.io](https://respond.io/)**  
-
-  **Meta Premier Partner and BSP with no setup fees or markups**—pay only Meta's official per-category fees plus respond.io subscription . **Capabilities**: unify multiple WhatsApp accounts/numbers in one inbox; AI Agents for FAQs/lead qualification; **WhatsApp Business Calling API** (calls and chats in same thread, with recordings and transcripts); Meta Conversions API (CAPI) for ad optimization; CRM integrations (HubSpot, Salesforce, Pipedrive, Odoo, Zoho, Shopify) . **Enterprise**: **99.999% uptime**, ISO 27001, GDPR, role-based access . **Number migration**: moves with display name, quality rating, messaging limits, and approved templates intact—no downtime, no renewed opt-ins . **Best for**: mid-market B2C businesses with high-volume WhatsApp conversations—accepting subscription plus Meta fees .
-
-
-
-- **[Interakt](https://www.interakt.shop/)**  
-
-  **Official WhatsApp Business API built for growth**—**100,000+ businesses**; no-code chatbot automates **80% of FAQs**; campaigns convert **45% faster**; one inbox for WhatsApp + Instagram; real-time ROI tracking . **Pricing**: subscription fee plus **Wallet recharge** for conversation messaging charges (non-transferable, non-refundable) . **Critical requirement**: client must maintain access to the registered SIM card and present it in emergencies within **30 minutes** . **Best for**: SMBs wanting no-code WhatsApp marketing, sales, and support—accepting wallet-based usage billing .
-
-
-
-- **[Zoko](https://www.zoko.io/)**  
-
-  **WhatsApp Business API with REST messaging endpoints**—`POST /message` sends text, richTemplate, document, image, video, and interactive buttons/lists . **24-hour rule**: WhatsApp allows business accounts to send conversational messages only for **24 hours** following the last customer message . **Best for**: developers wanting a simple REST API for WhatsApp messaging—accepting template approval and 24-hour window constraints .
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Evolution API](https://github.com/evolution-foundation/evolution-api)**  
-
-  **The most complete open-source WhatsApp integration layer**—**Apache-2.0 based license**, Node.js/TypeScript . **Backends**: **Baileys** (free, unofficial WhatsApp Web protocol) or **official WhatsApp Business Cloud API** . **Deployment**: Railway template with Postgres and Redis; multi-instance management; web manager at `/manager` . **Cost**: **no license fee or per-message charge**—you pay only for infrastructure (~**$5–15/month** on Railway for API, Postgres, and Redis at light to moderate use) . **Capabilities**: multi-tenant SaaS with isolated WhatsApp instances per client; webhooks, WebSocket, RabbitMQ, and SQS events; direct database access and full webhook control . **Critical caveat**: **Baileys is unofficial**—use a dedicated number and avoid spam to reduce ban risk . **Best for**: teams wanting a self-hosted WhatsApp API without per-message markup—accepting infrastructure ownership and unofficial-protocol risk if using Baileys .
-
-
-
-- **[WA Gateway (mimamch)](https://github.com/mimamch/wa-gateway)**  
-
-  **Self-hosted, multi-session WhatsApp gateway with web dashboard**—TypeScript, **394 stars** . **Features**: multi-device/multi-session (many phone numbers on one server); web dashboard for QR/pairing code linking; shared inbox with real-time chat; team roles (owner/admin/member); SQLite or Postgres; send text, images, videos, documents, audio, stickers, polls; webhooks for incoming messages and session status; message history API; audit log . **Critical caveat**: **uses unofficial WhatsApp Web protocol (Baileys)**—bulk or unsolicited messages can get your number banned . **Best for**: developers and internal tools wanting a self-hosted gateway with a web UI—accepting unofficial-protocol ban risk .
-
-
+- **[wapi.go](https://github.com/wapikit/wapi.go)** [![GitHub stars](https://img.shields.io/github/stars/wapikit/wapi.go?style=social&color=white)](https://github.com/wapikit/wapi.go/stargazers)  
+  **Golang SDK for WhatsApp Business Management API and Cloud API**—Apache 2.0, **beta**. **Features**: multiple phone number messaging clients; event listener for notifications and all WhatsApp Business Platform events; manage phone numbers and templates programmatically; standalone webhook server built with echo.
 
 - **[Wappa](https://pypi.org/project/wappa/)**  
-
-  **Open-source Python framework for WhatsApp Business Applications**—Apache-2.0, Python 3.12+ . **Clean architecture**: domain-driven design with dependency injection; type-safe Pydantic models for all WhatsApp data structures; multi-tenant for multiple business numbers; plugin system for Redis, CORS, rate limiting . **Capabilities**: all message types (text, media, interactive buttons, lists, templates); automatic media upload/download; state management via memory, JSON file, or Redis . **Built on FastAPI** with automatic OpenAPI docs; Docker support; Redis caching; structured logging . **Best for**: Python developers wanting a clean, type-safe framework for WhatsApp bots and workflows—accepting that you still need Meta Cloud API credentials .
-
-
-
-- **[wapi.go](https://pkg.go.dev/github.com/wapikit/wapi.go)**  
-
-  **Golang SDK for WhatsApp Business Management API and Cloud API**—Apache 2.0, **beta** . **Features**: multiple phone number messaging clients; send messages with least configuration; event listener for notifications (user and system) and all WhatsApp Business Platform events; manage phone numbers and templates programmatically; upload media; reply and react to incoming messages . **Standalone webhook server** built with echo; getters for route handlers to integrate into existing backends . **Best for**: Go developers wanting a native SDK for WhatsApp Cloud API—accepting beta status and unofficial SDK status .
+  **Open-source Python framework for WhatsApp Business Applications**—Apache-2.0, Python 3.12+. **Clean architecture**: domain-driven design with dependency injection; type-safe Pydantic models; multi-tenant for multiple business numbers; built on FastAPI with automatic OpenAPI docs, Docker support, and Redis state management.
 
 
 
@@ -140,7 +112,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -158,7 +130,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -189,3 +161,13 @@ Star the repo if you find it useful!
 **Made for developers, product teams, and businesses evaluating WhatsApp Business API integration and self-hosted messaging infrastructure.**  
 
 Let's make WhatsApp choices more open, protocol-aware, and honestly scoped.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Whatsapp-Business-API&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Whatsapp-Business-API&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome WhatsApp Business API**! If this curated list helped you evaluate a WhatsApp BSP, Cloud API SDK, or self-hosted gateway, please consider **starring, forking, and sharing** the repository with your team.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
