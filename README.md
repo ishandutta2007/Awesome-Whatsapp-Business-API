@@ -72,25 +72,25 @@ The global Communications Platform as a Service (CPaaS) and conversational messa
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[whatsapp-web.js](https://github.com/pedroslopez/whatsapp-web.js)** [![GitHub stars](https://img.shields.io/github/stars/pedroslopez/whatsapp-web.js?style=social&color=white)](https://github.com/pedroslopez/whatsapp-web.js/stargazers)  
+- **[whatsapp-web.js](https://github.com/pedroslopez/whatsapp-web.js)** [![GitHub_Stars](https://img.shields.io/github/stars/pedroslopez/whatsapp-web.js?style=social&color=white)](https://github.com/pedroslopez/whatsapp-web.js/stargazers)  
   **The most popular Node.js client library for WhatsApp Web**—Apache-2.0, Puppeteer-based. Supports sending/receiving media, group management, reactions, and stickers via an event-driven JavaScript API. **Critical caveat**: uses unofficial WhatsApp Web automation—subject to ban risk for unsolicited bulk messaging.
 
-- **[Baileys](https://github.com/WhiskeySockets/Baileys)** [![GitHub stars](https://img.shields.io/github/stars/WhiskeySockets/Baileys?style=social&color=white)](https://github.com/WhiskeySockets/Baileys/stargazers)  
+- **[Baileys](https://github.com/WhiskeySockets/Baileys)** [![GitHub_Stars](https://img.shields.io/github/stars/WhiskeySockets/Baileys?style=social&color=white)](https://github.com/WhiskeySockets/Baileys/stargazers)  
   **Lightweight WebSocket-based TypeScript/JavaScript WhatsApp Web API**—no browser/Puppeteer overhead. Powers many self-hosted gateways (including Evolution API and WA Gateway) with multi-device support, low memory footprint, and full message/media handling. **Critical caveat**: unofficial protocol—use dedicated numbers and avoid spam.
 
-- **[Evolution API](https://github.com/EvolutionAPI/evolution-api)** [![GitHub stars](https://img.shields.io/github/stars/EvolutionAPI/evolution-api?style=social&color=white)](https://github.com/EvolutionAPI/evolution-api/stargazers)  
+- **[Evolution API](https://github.com/EvolutionAPI/evolution-api)** [![GitHub_Stars](https://img.shields.io/github/stars/EvolutionAPI/evolution-api?style=social&color=white)](https://github.com/EvolutionAPI/evolution-api/stargazers)  
   **The most complete open-source WhatsApp integration layer**—**Apache-2.0 based license**, Node.js/TypeScript. **Backends**: **Baileys** (free, unofficial WhatsApp Web protocol) or **official WhatsApp Business Cloud API**. **Deployment**: Railway template with Postgres and Redis; multi-instance management; web manager at `/manager`. **Cost**: **no license fee or per-message charge**—you pay only for infrastructure (~**$5–15/month** on Railway). **Capabilities**: multi-tenant SaaS with isolated WhatsApp instances per client; webhooks, WebSocket, RabbitMQ, and SQS events.
 
-- **[WAHA (WhatsApp HTTP API)](https://github.com/devlikeapro/waha)** [![GitHub stars](https://img.shields.io/github/stars/devlikeapro/waha?style=social&color=white)](https://github.com/devlikeapro/waha/stargazers)  
+- **[WAHA (WhatsApp HTTP API)](https://github.com/devlikeapro/waha)** [![GitHub_Stars](https://img.shields.io/github/stars/devlikeapro/waha?style=social&color=white)](https://github.com/devlikeapro/waha/stargazers)  
   **Self-hosted WhatsApp HTTP API in Docker**—run a REST API and webhooks for WhatsApp in minutes with multiple engine backends (WEBJS, NOWEB, GOWS). Ideal for language-agnostic integrations (Python, Go, PHP, n8n) with Swagger/OpenAPI docs out of the box.
 
-- **[wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)** [![GitHub stars](https://img.shields.io/github/stars/open-wa/wa-automate-nodejs?style=social&color=white)](https://github.com/open-wa/wa-automate-nodejs/stargazers)  
+- **[wa-automate-nodejs](https://github.com/open-wa/wa-automate-nodejs)** [![GitHub_Stars](https://img.shields.io/github/stars/open-wa/wa-automate-nodejs?style=social&color=white)](https://github.com/open-wa/wa-automate-nodejs/stargazers)  
   **Production-oriented Node.js WhatsApp automation library**—supports multi-device, Docker deployment, Easy API REST server, and rich media/sticker/group tooling.
 
-- **[WA Gateway (mimamch)](https://github.com/mimamch/wa-gateway)** [![GitHub stars](https://img.shields.io/github/stars/mimamch/wa-gateway?style=social&color=white)](https://github.com/mimamch/wa-gateway/stargazers)  
+- **[WA Gateway (mimamch)](https://github.com/mimamch/wa-gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/mimamch/wa-gateway?style=social&color=white)](https://github.com/mimamch/wa-gateway/stargazers)  
   **Self-hosted, multi-session WhatsApp gateway with web dashboard**—TypeScript. **Features**: multi-device/multi-session (many phone numbers on one server); web dashboard for QR/pairing code linking; shared inbox with real-time chat; team roles (owner/admin/member); SQLite or Postgres; webhooks and audit log. **Critical caveat**: **uses unofficial WhatsApp Web protocol (Baileys)**—bulk or unsolicited messages can get your number banned.
 
-- **[wapi.go](https://github.com/wapikit/wapi.go)** [![GitHub stars](https://img.shields.io/github/stars/wapikit/wapi.go?style=social&color=white)](https://github.com/wapikit/wapi.go/stargazers)  
+- **[wapi.go](https://github.com/wapikit/wapi.go)** [![GitHub_Stars](https://img.shields.io/github/stars/wapikit/wapi.go?style=social&color=white)](https://github.com/wapikit/wapi.go/stargazers)  
   **Golang SDK for WhatsApp Business Management API and Cloud API**—Apache 2.0, **beta**. **Features**: multiple phone number messaging clients; event listener for notifications and all WhatsApp Business Platform events; manage phone numbers and templates programmatically; standalone webhook server built with echo.
 
 - **[Wappa](https://pypi.org/project/wappa/)**  
